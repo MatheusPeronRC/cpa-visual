@@ -2,9 +2,9 @@
 
 Plataforma independente de estudos para a certificação CPA da ANBIMA, com teoria visual, simuladores, questões comentadas e flashcards.
 
-## Versão 1.2
+## Versão 1.3
 
-- Aulas disponíveis: mercado monetário, mercado de crédito e mercado cambial.
+- Aulas disponíveis: mercado monetário, mercado de crédito, mercado cambial e mercado de capitais.
 - Progresso armazenado localmente no navegador.
 - HTML, CSS e JavaScript sem dependências externas.
 
