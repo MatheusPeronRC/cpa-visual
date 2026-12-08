@@ -2,9 +2,9 @@
 
 Plataforma independente de estudos para a certificação CPA da ANBIMA, com teoria visual, simuladores, questões comentadas e flashcards.
 
-## Versão 1.9
+## Versão 1.11
 
-- Aulas disponíveis: mercado monetário, mercado de crédito, mercado cambial, mercado de capitais, política fiscal, política monetária, indicadores econômicos, fundamentos da renda fixa, Tesouro Direto e títulos bancários.
+- Aulas disponíveis: mercado monetário, mercado de crédito, mercado cambial, mercado de capitais, política fiscal, política monetária, indicadores econômicos, fundamentos da renda fixa, Tesouro Direto, títulos bancários, debêntures, CRI e CRA, poupança, TR e TLP.
 - Progresso armazenado localmente no navegador.
 - HTML, CSS e JavaScript sem dependências externas.
 
