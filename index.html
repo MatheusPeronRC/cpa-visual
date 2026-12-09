@@ -5,6 +5,9 @@
 
 
 /* Caderno flutuante: uma folha livre para cada aula. */
+.notes-undo:disabled,.notes-undo:disabled:hover{opacity:.38;cursor:default;background:var(--bg);box-shadow:none}
+.notes-undo .svg-icon{width:21px;height:21px}
+@media(max-width:320px){.notes-header-actions{gap:4px}}
 .notes-format{display:grid;place-items:center;width:44px;height:44px;border-radius:11px;background:var(--bg);color:var(--ink);font-size:18px;font-weight:750;flex:none}
 .notes-format:hover,.notes-format[aria-pressed="true"]{background:var(--soft);box-shadow:inset 0 0 0 1px #75a891}
 .notes-red span{color:#c62828;border-bottom:3px solid #c62828;line-height:1.2;padding:0 3px}
@@ -42,7 +45,7 @@ body.notes-open{overflow:hidden}
 <div class="app"><div id="overlay" class="overlay"></div><aside class="sidebar" id="sidebar"><div class="brand"><div class="brandmark"><svg class="svg-icon" style="width:26px;height:26px"><use href="#i-chart"/></svg></div><div><b>CPA<span style="color:#176b52">visual</span></b><small>ESTUDE PARA ENTENDER</small></div></div><div class="label side-label">Seu espaço</div><button class="navitem" data-page="catalog"><svg class="svg-icon"><use href="#i-grid"/></svg> Trilha de estudos</button><div id="nav"></div><div class="sidebar-bottom"><div class="side-summary"><b>Progresso disponível</b><span id="sideProgress">0/1</span></div><div class="track"><span id="sideBar" style="width:0%"></span></div><p class="small">Seu progresso fica neste navegador. Novas aulas serão adicionadas à trilha.</p></div></aside><main class="main"><header class="top"><div class="crumb"><button class="menu" id="menuBtn" aria-label="Abrir menu"><svg class="svg-icon"><use href="#i-menu"/></svg></button><span>CPA 2026</span><span class="long">/</span><span class="long" id="crumbModule">Sistema Financeiro</span><span>/</span><b id="crumbTitle">Mercado monetário</b></div><div class="top-actions"><span class="pill"><svg class="svg-icon" style="color:var(--green)"><use href="#i-target"/></svg><span id="topScore">0 questões</span></span></div></header><div class="layout"><div id="content" class="content"></div><aside id="rail" class="rail"></aside></div></main></div><div id="toast" class="toast hidden" role="status"></div>
 <button type="button" class="notes-launch hidden" id="notesLaunch" aria-haspopup="dialog" aria-controls="notesDialog" aria-expanded="false"><svg class="svg-icon" aria-hidden="true"><use href="#i-note"/></svg> Anotações</button>
 <dialog class="notes-dialog" id="notesDialog" aria-labelledby="notesDialogTitle" aria-describedby="notesLessonName">
-  <header class="notes-dialog-header"><div><h2 id="notesDialogTitle">Minhas anotações</h2><p id="notesLessonName"></p></div><div class="notes-header-actions"><button type="button" class="notes-bold" id="notesBold" aria-label="Negrito (Ctrl+B ou Cmd+B)" aria-keyshortcuts="Control+B Meta+B" aria-pressed="false" title="Negrito (Ctrl+B ou Cmd+B)"><strong>B</strong></button><button type="button" class="notes-format notes-red" id="notesRed" aria-label="Texto vermelho" aria-pressed="false" title="Texto vermelho — clique novamente para voltar à cor normal"><span aria-hidden="true">A</span></button><button type="button" class="notes-format notes-yellow" id="notesYellow" aria-label="Marca-texto amarelo" aria-pressed="false" title="Marca-texto amarelo — clique novamente para remover"><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-9 9-5-5zM7 14l-4 4v3h6l3-2"/><path d="M3 22h18" stroke="#c19a23" stroke-width="2.5"/></svg></button><button type="button" class="notes-close" id="notesClose" autofocus aria-label="Fechar anotações"><svg class="svg-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+  <header class="notes-dialog-header"><div><h2 id="notesDialogTitle">Minhas anotações</h2><p id="notesLessonName"></p></div><div class="notes-header-actions"><button type="button" class="notes-format notes-undo" id="notesUndo" aria-label="Desfazer (Ctrl+Z ou Cmd+Z)" aria-keyshortcuts="Control+Z Meta+Z" title="Desfazer (Ctrl+Z ou Cmd+Z)" disabled><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 3 8l6-6M3 8h11a7 7 0 0 1 0 14h-2"/></svg></button><button type="button" class="notes-bold" id="notesBold" aria-label="Negrito (Ctrl+B ou Cmd+B)" aria-keyshortcuts="Control+B Meta+B" aria-pressed="false" title="Negrito (Ctrl+B ou Cmd+B)"><strong>B</strong></button><button type="button" class="notes-format notes-red" id="notesRed" aria-label="Texto vermelho" aria-pressed="false" title="Texto vermelho — clique novamente para voltar à cor normal"><span aria-hidden="true">A</span></button><button type="button" class="notes-format notes-yellow" id="notesYellow" aria-label="Marca-texto amarelo" aria-pressed="false" title="Marca-texto amarelo — clique novamente para remover"><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-9 9-5-5zM7 14l-4 4v3h6l3-2"/><path d="M3 22h18" stroke="#c19a23" stroke-width="2.5"/></svg></button><button type="button" class="notes-close" id="notesClose" autofocus aria-label="Fechar anotações"><svg class="svg-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
   <div class="notes-paper"><div id="notesPaper" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Anotações livres desta aula" data-placeholder="Escreva aqui..." spellcheck="true"></div></div>
   <footer class="notes-dialog-footer"><div class="notes-status" id="notesSaveStatus" role="status"><svg class="svg-icon" aria-hidden="true"><use href="#i-check"/></svg><span id="notesSaveMessage">Salvamento automático neste navegador</span></div></footer>
 </dialog>
@@ -197,6 +200,8 @@ function renderFlash(){let l=lessons[current],f=l.flash[flashIndex],known=record
 const NOTES_PREFIX='cpa-visual-notes-v3:',PLAIN_NOTES_PREFIX='cpa-visual-notes-v2:',LEGACY_NOTES_PREFIX='cpa-visual-notes-v1:';
 const notesCache=new Map(),notesStorageErrors=new Set();
 let notesLesson=null,notesSelection=null;
+let noteUndoStack=[],noteRedoStack=[],noteHistoryValue='',noteHistoryRestoring=false;
+const NOTE_HISTORY_LIMIT=100;
 const NOTE_RED='#c62828',NOTE_INK='#182d29',NOTE_YELLOW='#fff19a',NOTE_CLEAR='#ffffff';
 function legacyToPlainText(raw){
   if(raw===null)return '';
@@ -291,6 +296,7 @@ function openNotes(){
   $('notesLessonName').textContent=lessons[current].title;
   notesSelection=null;
   $('notesPaper').innerHTML=readNotes(notesLesson);
+  resetNoteHistory(cleanNoteHtml($('notesPaper').innerHTML));
   ['notesBold','notesRed','notesYellow'].forEach(id=>$(id).setAttribute('aria-pressed','false'));
   showNotesStatus(notesLesson);
   dialog.showModal();
@@ -332,8 +338,73 @@ function focusNoteSelection(){
   }
   return true;
 }
+
+/* Histórico exclusivamente da aula aberta, incluindo a formatação.
+   Não depende da pilha de edição global do navegador. */
+function updateNoteHistoryButtons(){
+  $('notesUndo').disabled=noteUndoStack.length===0;
+}
+function resetNoteHistory(html){
+  noteUndoStack=[];noteRedoStack=[];noteHistoryValue=html;noteHistoryRestoring=false;
+  updateNoteHistoryButtons();
+}
+function pushNoteHistory(stack,value){
+  stack.push(value);
+  if(stack.length>NOTE_HISTORY_LIMIT)stack.shift();
+}
+function recordNoteHistory(html){
+  if(noteHistoryRestoring||html===noteHistoryValue)return;
+  pushNoteHistory(noteUndoStack,noteHistoryValue);
+  noteRedoStack=[];
+  noteHistoryValue=html;
+  updateNoteHistoryButtons();
+}
+function restoreNoteHistory(direction){
+  if(notesLesson===null||!$('notesDialog').open)return;
+  const from=direction==='redo'?noteRedoStack:noteUndoStack;
+  const to=direction==='redo'?noteUndoStack:noteRedoStack;
+  if(!from.length)return;
+  const editor=$('notesPaper');
+  const live=noteRange();
+  let caret=null;
+  if(live){
+    try{const prefix=document.createRange();prefix.selectNodeContents(editor);prefix.setEnd(live.startContainer,live.startOffset);caret=prefix.toString().length}catch(e){}
+  }
+  const html=from.pop();
+  pushNoteHistory(to,noteHistoryValue);
+  noteHistoryRestoring=true;
+  try{
+    editor.innerHTML=html;
+    notesSelection=null;
+    editor.focus({preventScroll:true});
+    const selection=window.getSelection();
+    if(selection){
+      const range=document.createRange();range.selectNodeContents(editor);range.collapse(false);
+      if(caret!==null){
+        const walker=document.createTreeWalker(editor,NodeFilter.SHOW_TEXT);
+        let n,remaining=caret;
+        while((n=walker.nextNode())){
+          if(remaining<=n.nodeValue.length){range.setStart(n,remaining);range.collapse(true);break}
+          remaining-=n.nodeValue.length;
+        }
+      }
+      selection.removeAllRanges();selection.addRange(range);
+    }
+    noteHistoryValue=html;
+    writeNotes(notesLesson,html);
+    rememberNotesSelection();
+  }finally{
+    noteHistoryRestoring=false;updateNoteHistoryButtons();
+  }
+}
+function undoNotes(){restoreNoteHistory('undo')}
+function redoNotes(){restoreNoteHistory('redo')}
+
 function saveEditorNotes(){
-  if(notesLesson!==null)writeNotes(notesLesson,cleanNoteHtml($('notesPaper').innerHTML));
+  if(notesLesson===null||noteHistoryRestoring)return;
+  const html=cleanNoteHtml($('notesPaper').innerHTML);
+  recordNoteHistory(html);
+  writeNotes(notesLesson,html);
 }
 function toggleNotesBold(){
   if(notesLesson===null||!$('notesDialog').open||!focusNoteSelection())return;
@@ -387,6 +458,22 @@ $('notesPaper').addEventListener('keydown',e=>{
     e.preventDefault();if(!e.repeat){rememberNotesSelection();toggleNotesBold()}
   }
 });
+$('notesDialog').addEventListener('keydown',e=>{
+  if(!(e.ctrlKey||e.metaKey)||e.altKey||e.isComposing)return;
+  const key=e.key.toLowerCase();
+  if(key==='z'||(key==='y'&&!e.shiftKey)){
+    e.preventDefault();
+    if(key==='y'||e.shiftKey)redoNotes();else undoNotes();
+  }
+});
+$('notesPaper').addEventListener('beforeinput',e=>{
+  if(e.cancelable&&(e.inputType==='historyUndo'||e.inputType==='historyRedo')){
+    e.preventDefault();
+    if(e.inputType==='historyUndo')undoNotes();else redoNotes();
+  }
+});
+$('notesUndo').addEventListener('mousedown',e=>{rememberNotesSelection();e.preventDefault()});
+$('notesUndo').addEventListener('click',undoNotes);
 $('notesPaper').addEventListener('paste',pasteNoteText);
 $('notesPaper').addEventListener('drop',e=>e.preventDefault());
 document.addEventListener('selectionchange',rememberNotesSelection);
@@ -400,7 +487,7 @@ for(const [id,kind] of [['notesRed','red'],['notesYellow','yellow']]){
 $('notesDialog').addEventListener('close',()=>{
   document.body.classList.remove('notes-open');
   $('notesLaunch').setAttribute('aria-expanded','false');
-  notesLesson=null;notesSelection=null;
+  notesLesson=null;notesSelection=null;resetNoteHistory('');
   if(page==='lesson')$('notesLaunch').focus({preventScroll:true});
 });
 $('notesDialog').addEventListener('click',e=>{
