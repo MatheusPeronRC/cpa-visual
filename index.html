@@ -5,6 +5,11 @@
 
 
 /* Caderno flutuante: uma folha livre para cada aula. */
+.notes-list .svg-icon{width:22px;height:22px}
+.notes-paper #notesPaper ul{list-style-type:disc;padding-inline-start:1.6em;margin:.25em 0;white-space:normal}
+.notes-paper #notesPaper ul ul{list-style-type:circle}
+.notes-paper #notesPaper li{white-space:pre-wrap;padding-inline-start:.12em}
+@media(max-width:520px){.notes-dialog .notes-dialog-header{flex-wrap:wrap}.notes-dialog .notes-dialog-header>div:first-child{width:100%}.notes-dialog .notes-header-actions{width:100%;flex-wrap:wrap;gap:4px}.notes-dialog .notes-header-actions .notes-close{margin-left:auto}}
 .notes-undo:disabled,.notes-undo:disabled:hover{opacity:.38;cursor:default;background:var(--bg);box-shadow:none}
 .notes-undo .svg-icon{width:21px;height:21px}
 @media(max-width:320px){.notes-header-actions{gap:4px}}
@@ -45,7 +50,7 @@ body.notes-open{overflow:hidden}
 <div class="app"><div id="overlay" class="overlay"></div><aside class="sidebar" id="sidebar"><div class="brand"><div class="brandmark"><svg class="svg-icon" style="width:26px;height:26px"><use href="#i-chart"/></svg></div><div><b>CPA<span style="color:#176b52">visual</span></b><small>ESTUDE PARA ENTENDER</small></div></div><div class="label side-label">Seu espaço</div><button class="navitem" data-page="catalog"><svg class="svg-icon"><use href="#i-grid"/></svg> Trilha de estudos</button><div id="nav"></div><div class="sidebar-bottom"><div class="side-summary"><b>Progresso disponível</b><span id="sideProgress">0/1</span></div><div class="track"><span id="sideBar" style="width:0%"></span></div><p class="small">Seu progresso fica neste navegador. Novas aulas serão adicionadas à trilha.</p></div></aside><main class="main"><header class="top"><div class="crumb"><button class="menu" id="menuBtn" aria-label="Abrir menu"><svg class="svg-icon"><use href="#i-menu"/></svg></button><span>CPA 2026</span><span class="long">/</span><span class="long" id="crumbModule">Sistema Financeiro</span><span>/</span><b id="crumbTitle">Mercado monetário</b></div><div class="top-actions"><span class="pill"><svg class="svg-icon" style="color:var(--green)"><use href="#i-target"/></svg><span id="topScore">0 questões</span></span></div></header><div class="layout"><div id="content" class="content"></div><aside id="rail" class="rail"></aside></div></main></div><div id="toast" class="toast hidden" role="status"></div>
 <button type="button" class="notes-launch hidden" id="notesLaunch" aria-haspopup="dialog" aria-controls="notesDialog" aria-expanded="false"><svg class="svg-icon" aria-hidden="true"><use href="#i-note"/></svg> Anotações</button>
 <dialog class="notes-dialog" id="notesDialog" aria-labelledby="notesDialogTitle" aria-describedby="notesLessonName">
-  <header class="notes-dialog-header"><div><h2 id="notesDialogTitle">Minhas anotações</h2><p id="notesLessonName"></p></div><div class="notes-header-actions"><button type="button" class="notes-format notes-undo" id="notesUndo" aria-label="Desfazer (Ctrl+Z ou Cmd+Z)" aria-keyshortcuts="Control+Z Meta+Z" title="Desfazer (Ctrl+Z ou Cmd+Z)" disabled><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 3 8l6-6M3 8h11a7 7 0 0 1 0 14h-2"/></svg></button><button type="button" class="notes-bold" id="notesBold" aria-label="Negrito (Ctrl+B ou Cmd+B)" aria-keyshortcuts="Control+B Meta+B" aria-pressed="false" title="Negrito (Ctrl+B ou Cmd+B)"><strong>B</strong></button><button type="button" class="notes-format notes-red" id="notesRed" aria-label="Texto vermelho" aria-pressed="false" title="Texto vermelho — clique novamente para voltar à cor normal"><span aria-hidden="true">A</span></button><button type="button" class="notes-format notes-yellow" id="notesYellow" aria-label="Marca-texto amarelo" aria-pressed="false" title="Marca-texto amarelo — clique novamente para remover"><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-9 9-5-5zM7 14l-4 4v3h6l3-2"/><path d="M3 22h18" stroke="#c19a23" stroke-width="2.5"/></svg></button><button type="button" class="notes-close" id="notesClose" autofocus aria-label="Fechar anotações"><svg class="svg-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
+  <header class="notes-dialog-header"><div><h2 id="notesDialogTitle">Minhas anotações</h2><p id="notesLessonName"></p></div><div class="notes-header-actions"><button type="button" class="notes-format notes-undo" id="notesUndo" aria-label="Desfazer (Ctrl+Z ou Cmd+Z)" aria-keyshortcuts="Control+Z Meta+Z" title="Desfazer (Ctrl+Z ou Cmd+Z)" disabled><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 3 8l6-6M3 8h11a7 7 0 0 1 0 14h-2"/></svg></button><button type="button" class="notes-bold" id="notesBold" aria-label="Negrito (Ctrl+B ou Cmd+B)" aria-keyshortcuts="Control+B Meta+B" aria-pressed="false" title="Negrito (Ctrl+B ou Cmd+B)"><strong>B</strong></button><button type="button" class="notes-format notes-red" id="notesRed" aria-label="Texto vermelho" aria-pressed="false" title="Texto vermelho — clique novamente para voltar à cor normal"><span aria-hidden="true">A</span></button><button type="button" class="notes-format notes-yellow" id="notesYellow" aria-label="Marca-texto amarelo" aria-pressed="false" title="Marca-texto amarelo — clique novamente para remover"><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 3 7 7-9 9-5-5zM7 14l-4 4v3h6l3-2"/><path d="M3 22h18" stroke="#c19a23" stroke-width="2.5"/></svg></button><button type="button" class="notes-format notes-list" id="notesList" aria-label="Lista com marcadores" aria-pressed="false" title="Lista com marcadores — clique para ativar ou desativar"><svg class="svg-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="4" cy="6" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.4" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.4" fill="currentColor" stroke="none"/><path d="M9 6h12M9 12h12M9 18h12"/></svg></button><button type="button" class="notes-close" id="notesClose" autofocus aria-label="Fechar anotações"><svg class="svg-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div></header>
   <div class="notes-paper"><div id="notesPaper" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Anotações livres desta aula" data-placeholder="Escreva aqui..." spellcheck="true"></div></div>
   <footer class="notes-dialog-footer"><div class="notes-status" id="notesSaveStatus" role="status"><svg class="svg-icon" aria-hidden="true"><use href="#i-check"/></svg><span id="notesSaveMessage">Salvamento automático neste navegador</span></div></footer>
 </dialog>
@@ -230,7 +235,7 @@ function allowedNoteBackground(value){
   if(k===NOTE_CLEAR||k==='#fff'||k==='white'||k==='rgb(255,255,255)'||k==='rgba(255,255,255,1)')return NOTE_CLEAR;
   return '';
 }
-// Preserve only text, line structure, bold/normal and the fixed note palette.
+// Preserve only text, line structure, lists, bold/normal and the fixed note palette.
 // All other styles, arbitrary attributes and active content are discarded.
 function cleanNoteHtml(value){
   const template=document.createElement('template');
@@ -242,6 +247,20 @@ function cleanNoteHtml(value){
     if(node.nodeType!==1||blocked.has(node.tagName))return;
     const tag=node.tagName;
     if(tag==='BR'){parent.appendChild(document.createElement('br'));return}
+    // Preserve list semantics across autosave, reload and history restoration.
+    // Apply only the existing approved formatting directly to list elements.
+    if(tag==='UL'||tag==='LI'||tag==='OL'){
+      const item=document.createElement(tag.toLowerCase());
+      const weight=node.style?.fontWeight||'';
+      if(weight==='bold'||weight==='bolder'||/^[6-9]00$/.test(weight))item.style.fontWeight='bold';
+      else if(weight==='normal'||weight==='400'||weight==='lighter')item.style.fontWeight='normal';
+      const fg=allowedNoteForeground(node.style?.color),bg=allowedNoteBackground(node.style?.backgroundColor);
+      if(fg)item.style.color=fg;
+      if(bg)item.style.backgroundColor=bg;
+      parent.appendChild(item);
+      Array.from(node.childNodes).forEach(child=>copyNode(child,item));
+      return;
+    }
     let target=parent;
     if(tag==='DIV'||tag==='P'){
       target=document.createElement(tag.toLowerCase());parent.appendChild(target);
@@ -297,7 +316,7 @@ function openNotes(){
   notesSelection=null;
   $('notesPaper').innerHTML=readNotes(notesLesson);
   resetNoteHistory(cleanNoteHtml($('notesPaper').innerHTML));
-  ['notesBold','notesRed','notesYellow'].forEach(id=>$(id).setAttribute('aria-pressed','false'));
+  ['notesBold','notesRed','notesYellow','notesList'].forEach(id=>$(id).setAttribute('aria-pressed','false'));
   showNotesStatus(notesLesson);
   dialog.showModal();
   $('notesLaunch').setAttribute('aria-expanded','true');
@@ -324,6 +343,7 @@ function rememberNotesSelection(){
   try{$('notesBold').setAttribute('aria-pressed',String(document.queryCommandState('bold')))}catch(e){}
   try{$('notesRed').setAttribute('aria-pressed',String(allowedNoteForeground(document.queryCommandValue('foreColor'))===NOTE_RED))}catch(e){}
   $('notesYellow').setAttribute('aria-pressed',String(noteHighlightActive()));
+  try{$('notesList').setAttribute('aria-pressed',String(document.queryCommandState('insertUnorderedList')))}catch(e){}
 }
 function focusNoteSelection(){
   const editor=$('notesPaper'),live=noteRange(),range=live||notesSelection;
@@ -438,6 +458,16 @@ function toggleNoteColor(kind){
   }catch(e){notify('Não foi possível aplicar a cor neste navegador.')}
 }
 
+function toggleNoteList(){
+  if(notesLesson===null||!$('notesDialog').open||!focusNoteSelection())return;
+  try{
+    const ok=document.execCommand('insertUnorderedList',false,null);
+    if(!ok){$('notesSaveMessage').textContent='O navegador não conseguiu criar a lista.';return}
+    saveEditorNotes();
+    rememberNotesSelection();
+  }catch(e){$('notesSaveMessage').textContent='Não foi possível criar a lista neste navegador.'}
+}
+
 function pasteNoteText(event){
   event.preventDefault();
   const text=event.clipboardData?.getData('text/plain')||'';
@@ -479,6 +509,8 @@ $('notesPaper').addEventListener('drop',e=>e.preventDefault());
 document.addEventListener('selectionchange',rememberNotesSelection);
 $('notesBold').addEventListener('mousedown',e=>{rememberNotesSelection();e.preventDefault()});
 $('notesBold').addEventListener('click',toggleNotesBold);
+$('notesList').addEventListener('mousedown',e=>{rememberNotesSelection();e.preventDefault()});
+$('notesList').addEventListener('click',toggleNoteList);
 for(const [id,kind] of [['notesRed','red'],['notesYellow','yellow']]){
   $(id).addEventListener('mousedown',e=>{rememberNotesSelection();e.preventDefault()});
   $(id).addEventListener('click',()=>toggleNoteColor(kind));
