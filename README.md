@@ -2,9 +2,10 @@
 
 Plataforma independente de estudos para a certificação CPA da ANBIMA, com teoria visual, simuladores, questões comentadas e flashcards.
 
-## Versão 1.17
+## Versão 1.18
 
 - Aulas disponíveis: mercado monetário, mercado de crédito, mercado cambial, mercado de capitais, política fiscal, política monetária, indicadores econômicos, fundamentos da renda fixa, Tesouro Direto, títulos bancários, debêntures, CRI e CRA, poupança, TR e TLP.
+- Aula de títulos bancários ampliada: CDB, CDI, remuneração, liquidez, vencimento, simulador de IR/IOF, FGC, titularidade PJ e situações práticas de atendimento.
 - Progresso armazenado localmente no navegador.
 - Caderno flutuante individual por aula: botão de anotações que abre uma folha branca de escrita livre sobre o conteúdo, com negrito via Ctrl+B/Cmd+B ou botão B, texto vermelho, marca-texto amarelo, listas com marcadores, desfazer (Ctrl+Z/Cmd+Z), refazer (Ctrl+Y/Ctrl+Shift+Z) e salvamento automático local. O histórico de edição é limitado às últimas 100 alterações da abertura atual do caderno. Anotações anteriores são convertidas em texto livre sem excluir a versão antiga. Sem sincronização entre dispositivos.
 - HTML, CSS e JavaScript sem dependências externas.
